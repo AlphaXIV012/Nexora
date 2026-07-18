@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="SaaS operations dashboard mockup">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#0a1020"/>
+      <stop offset="1" stop-color="#102839"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop stop-color="#39d6d6"/>
+      <stop offset="1" stop-color="#b7f56a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg)"/>
+  <rect x="70" y="64" width="660" height="432" rx="26" fill="#101827" stroke="#2c3c55"/>
+  <rect x="70" y="64" width="660" height="58" rx="26" fill="#151f32"/>
+  <circle cx="108" cy="94" r="8" fill="#ff6b6b"/>
+  <circle cx="134" cy="94" r="8" fill="#ffd166"/>
+  <circle cx="160" cy="94" r="8" fill="#39d6d6"/>
+  <text x="190" y="101" fill="#edf5ff" font-family="Arial, sans-serif" font-size="20" font-weight="700">Operations Command Center</text>
+  <rect x="104" y="154" width="132" height="286" rx="16" fill="#0b1220"/>
+  <rect x="264" y="154" width="180" height="118" rx="16" fill="#14233a"/>
+  <rect x="474" y="154" width="220" height="118" rx="16" fill="#14233a"/>
+  <rect x="264" y="302" width="430" height="138" rx="16" fill="#0c1424"/>
+  <text x="124" y="185" fill="#39d6d6" font-family="Arial, sans-serif" font-size="15" font-weight="700">Projects</text>
+  <rect x="124" y="212" width="88" height="10" rx="5" fill="#26364f"/>
+  <rect x="124" y="244" width="72" height="10" rx="5" fill="#26364f"/>
+  <rect x="124" y="276" width="94" height="10" rx="5" fill="#26364f"/>
+  <text x="290" y="192" fill="#aab7cf" font-family="Arial, sans-serif" font-size="14">Active Builds</text>
+  <text x="290" y="236" fill="#ffffff" font-family="Arial, sans-serif" font-size="44" font-weight="700">42</text>
+  <text x="500" y="192" fill="#aab7cf" font-family="Arial, sans-serif" font-size="14">Release Health</text>
+  <path d="M502 238c38-56 82-44 112-10 22 24 43 20 64-16" fill="none" stroke="url(#accent)" stroke-width="9" stroke-linecap="round"/>
+  <rect x="298" y="347" width="38" height="58" rx="7" fill="#39d6d6"/>
+  <rect x="366" y="321" width="38" height="84" rx="7" fill="#6b8cff"/>
+  <rect x="434" y="359" width="38" height="46" rx="7" fill="#b7f56a"/>
+  <rect x="502" y="309" width="38" height="96" rx="7" fill="#39d6d6"/>
+  <rect x="570" y="333" width="38" height="72" rx="7" fill="#6b8cff"/>
+  <text x="292" y="335" fill="#edf5ff" font-family="Arial, sans-serif" font-size="18" font-weight="700">Deployment Velocity</text>
+</svg>

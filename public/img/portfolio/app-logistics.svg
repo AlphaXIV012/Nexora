@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Logistics tracking app mockup">
+  <rect width="800" height="560" fill="#071017"/>
+  <rect x="84" y="74" width="632" height="412" rx="26" fill="#101827" stroke="#2a405a"/>
+  <rect x="116" y="112" width="348" height="334" rx="20" fill="#0b1220"/>
+  <rect x="496" y="112" width="188" height="334" rx="20" fill="#14233a"/>
+  <path d="M154 382c68-92 130-38 184-130 32-56 56-78 94-78" fill="none" stroke="#273852" stroke-width="34" stroke-linecap="round"/>
+  <path d="M154 382c68-92 130-38 184-130 32-56 56-78 94-78" fill="none" stroke="#39d6d6" stroke-width="10" stroke-linecap="round" stroke-dasharray="18 18"/>
+  <circle cx="154" cy="382" r="18" fill="#b7f56a"/>
+  <circle cx="338" cy="252" r="18" fill="#6b8cff"/>
+  <circle cx="432" cy="174" r="18" fill="#39d6d6"/>
+  <text x="532" y="164" fill="#ffffff" font-family="Arial, sans-serif" font-size="21" font-weight="700">FleetLive</text>
+  <rect x="532" y="204" width="102" height="12" rx="6" fill="#31435e"/>
+  <rect x="532" y="244" width="124" height="12" rx="6" fill="#31435e"/>
+  <rect x="532" y="284" width="82" height="12" rx="6" fill="#31435e"/>
+  <rect x="532" y="344" width="110" height="54" rx="14" fill="#39d6d6"/>
+  <text x="556" y="378" fill="#071017" font-family="Arial, sans-serif" font-size="17" font-weight="700">On Time</text>
+</svg>

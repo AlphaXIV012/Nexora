@@ -1,0 +1,184 @@
+{
+  "Header": {
+    "title": "Nexora Web Consultants",
+    "paragraph": "We design, build, maintain, and deploy secure web and mobile applications for startups, enterprises, nonprofits, and public-facing organizations."
+  },
+  "About": {
+    "paragraph": "Nexora partners with organizations that need dependable digital products, not just good-looking screens. Our team helps you clarify the product, engineer the application, connect the right infrastructure, and keep everything running after launch.",
+    "Why": [
+      "Product strategy before code",
+      "Modern web and mobile stacks",
+      "Cloud deployment support",
+      "Accessible, responsive interfaces"
+    ],
+    "Why2": [
+      "Maintenance and upgrades",
+      "Security-conscious delivery",
+      "API and systems integration",
+      "Clear reporting at every stage"
+    ]
+  },
+  "Gallery": [
+    {
+      "title": "SaaS Operations Dashboard",
+      "largeImage": "img/portfolio/app-dashboard.svg",
+      "smallImage": "img/portfolio/app-dashboard.svg"
+    },
+    {
+      "title": "Mobile Commerce Platform",
+      "largeImage": "img/portfolio/app-commerce.svg",
+      "smallImage": "img/portfolio/app-commerce.svg"
+    },
+    {
+      "title": "Healthcare Booking Portal",
+      "largeImage": "img/portfolio/app-health.svg",
+      "smallImage": "img/portfolio/app-health.svg"
+    },
+    {
+      "title": "Learning Management System",
+      "largeImage": "img/portfolio/app-learning.svg",
+      "smallImage": "img/portfolio/app-learning.svg"
+    },
+    {
+      "title": "Logistics Tracking App",
+      "largeImage": "img/portfolio/app-logistics.svg",
+      "smallImage": "img/portfolio/app-logistics.svg"
+    },
+    {
+      "title": "Corporate Website Relaunch",
+      "largeImage": "img/portfolio/app-corporate.svg",
+      "smallImage": "img/portfolio/app-corporate.svg"
+    },
+    {
+      "title": "Fintech Client Portal",
+      "largeImage": "img/portfolio/app-fintech.svg",
+      "smallImage": "img/portfolio/app-fintech.svg"
+    },
+    {
+      "title": "Membership Mobile App",
+      "largeImage": "img/portfolio/app-membership.svg",
+      "smallImage": "img/portfolio/app-membership.svg"
+    },
+    {
+      "title": "Government Service Platform",
+      "largeImage": "img/portfolio/app-civic.svg",
+      "smallImage": "img/portfolio/app-civic.svg"
+    }
+  ],
+  "Services": [
+    {
+      "icon": "fa fa-code",
+      "name": "Custom Web Applications",
+      "text": "We build fast, maintainable platforms with clean interfaces, reliable APIs, and workflows tailored to your organization."
+    },
+    {
+      "icon": "fa fa-mobile",
+      "name": "Mobile App Development",
+      "text": "From MVPs to production releases, we create mobile experiences that feel polished, practical, and easy to adopt."
+    },
+    {
+      "icon": "fa fa-cloud-upload",
+      "name": "Cloud Deployment",
+      "text": "We configure hosting, domains, environments, CI/CD, monitoring, backups, and launch plans so releases are calm."
+    },
+    {
+      "icon": "fa fa-cogs",
+      "name": "Maintenance and Support",
+      "text": "We keep products healthy with bug fixes, dependency upgrades, performance tuning, security updates, and feature iteration."
+    },
+    {
+      "icon": "fa fa-sitemap",
+      "name": "Systems Integration",
+      "text": "We connect CRMs, payment gateways, dashboards, third-party APIs, and internal tools into one smooth workflow."
+    },
+    {
+      "icon": "fa fa-line-chart",
+      "name": "Digital Product Consulting",
+      "text": "We help teams choose the right architecture, prioritize product roadmaps, and turn business requirements into buildable plans."
+    }
+  ],
+  "Testimonials": [
+    {
+      "img": "img/testimonials/01.jpg",
+      "text": "Nexora turned a messy manual workflow into a clean platform our team uses every day.",
+      "name": "Amina Cole, Operations Director"
+    },
+    {
+      "img": "img/testimonials/02.jpg",
+      "text": "They handled design, engineering, deployment, and post-launch support with impressive clarity.",
+      "name": "Marcus Reed, Founder"
+    },
+    {
+      "img": "img/testimonials/03.jpg",
+      "text": "Our mobile release was smooth, and the maintenance plan has saved us from recurring downtime.",
+      "name": "Helen Okafor, Program Lead"
+    },
+    {
+      "img": "img/testimonials/04.jpg",
+      "text": "They understood our organization quickly and delivered a product that felt custom from day one.",
+      "name": "Priya Shah, Product Manager"
+    },
+    {
+      "img": "img/testimonials/05.jpg",
+      "text": "The reporting, demos, and technical decisions were transparent throughout the project.",
+      "name": "Daniel Brooks, CTO"
+    },
+    {
+      "img": "img/testimonials/06.jpg",
+      "text": "We needed a partner who could build and stay with us after launch. Nexora did exactly that.",
+      "name": "Grace Mensah, Executive Director"
+    }
+  ],
+  "Team": [
+    {
+      "img": "img/team/01.jpg",
+      "name": "Jordan Blake",
+      "job": "Product Strategy Lead"
+    },
+    {
+      "img": "img/team/02.jpg",
+      "name": "Maya Chen",
+      "job": "Full-Stack Engineer"
+    },
+    {
+      "img": "img/team/03.jpg",
+      "name": "Nora Adeyemi",
+      "job": "Mobile Engineer"
+    },
+    {
+      "img": "img/team/04.jpg",
+      "name": "Leo Carter",
+      "job": "Cloud and DevOps Lead"
+    }
+  ],
+  "Contact": {
+    "address": "Remote-first team serving organizations worldwide",
+    "phone": "+1 555 018 2040",
+    "email": "clementpraize02@gmail.com",
+    "facebook": "https://facebook.com",
+    "twitter": "https://twitter.com",
+    "youtube": "https://youtube.com"
+  },
+  "Features": [
+    {
+      "icon": "fa fa-laptop",
+      "title": "Build",
+      "text": "We create responsive web platforms, admin portals, APIs, and mobile apps that match how your organization actually works."
+    },
+    {
+      "icon": "fa fa-wrench",
+      "title": "Maintain",
+      "text": "We improve existing applications with bug fixes, upgrades, accessibility work, performance tuning, and long-term support."
+    },
+    {
+      "icon": "fa fa-rocket",
+      "title": "Deploy",
+      "text": "We ship applications with dependable cloud infrastructure, release pipelines, monitoring, backups, and launch guidance."
+    },
+    {
+      "icon": "fa fa-handshake-o",
+      "title": "Consult",
+      "text": "We advise teams on product scope, technical architecture, integrations, and delivery plans before costly decisions are made."
+    }
+  ]
+}

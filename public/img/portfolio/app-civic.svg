@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Government service platform mockup">
+  <rect width="800" height="560" fill="#071017"/>
+  <rect x="72" y="76" width="656" height="408" rx="28" fill="#101827" stroke="#31435f"/>
+  <rect x="112" y="118" width="576" height="70" rx="18" fill="#14233a"/>
+  <text x="144" y="162" fill="#ffffff" font-family="Arial, sans-serif" font-size="24" font-weight="700">Civic Services Platform</text>
+  <rect x="112" y="230" width="166" height="174" rx="20" fill="#0b1220"/>
+  <rect x="317" y="230" width="166" height="174" rx="20" fill="#0b1220"/>
+  <rect x="522" y="230" width="166" height="174" rx="20" fill="#0b1220"/>
+  <rect x="150" y="270" width="90" height="64" rx="14" fill="#39d6d6"/>
+  <rect x="356" y="270" width="88" height="64" rx="14" fill="#6b8cff"/>
+  <rect x="562" y="270" width="86" height="64" rx="14" fill="#b7f56a"/>
+  <text x="146" y="368" fill="#edf5ff" font-family="Arial, sans-serif" font-size="18" font-weight="700">Permits</text>
+  <text x="352" y="368" fill="#edf5ff" font-family="Arial, sans-serif" font-size="18" font-weight="700">Requests</text>
+  <text x="558" y="368" fill="#edf5ff" font-family="Arial, sans-serif" font-size="18" font-weight="700">Payments</text>
+  <path d="M172 302h46M195 279v46" stroke="#071017" stroke-width="9" stroke-linecap="round"/>
+  <path d="M376 302h48" stroke="#071017" stroke-width="9" stroke-linecap="round"/>
+  <path d="M580 302h50M605 278v48" stroke="#071017" stroke-width="9" stroke-linecap="round"/>
+</svg>
